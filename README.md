@@ -1,4 +1,7 @@
-## Hi there 👋
+## Benvenuto 👋
+
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=maxsassano.maxsassano)
+
 
 <!--
 **maxsassano/maxsassano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
