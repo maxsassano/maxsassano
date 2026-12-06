@@ -3,6 +3,11 @@
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=maxsassano.maxsassano)
 ---
 
+<p align="center">
+  <img src="app-collection-banner.png" alt="App Collection" width="100%">
+</p>
+
+
 ## ☕ Sostieni il progetto
 
 Se l'app ti è utile, puoi offrirmi un caffè:
